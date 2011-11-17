@@ -16,7 +16,7 @@ To claim a particular month, simply add your name next to the (unclaimed) meetin
 # 2012 Meetings
 
 * **January 17** -- _Unclaimed_
-* **February 21** -- _Unclaimed_
+* **February 21** -- Mando (http://github.com/mando)
 * **April 17** -- _Unclaimed_
 * **May 15** -- _Unclaimed_
 * **June 19** -- _Unclaimed_
