@@ -19,7 +19,7 @@ To claim a particular month, simply add your name next to the (unclaimed) meetin
 * **February 21** -- [Mando Escamilla](http://github.com/mando)
 * **April 17** -- [Brad Fults](https://github.com/h3h)
 * **May 15** -- [Robert Rasmussen](https://github.com/robrasmussen)
-* **June 19** -- _Unclaimed_
+* **June 19** -- [Nola Stowe](https://github.com/rubygeek)
 * **July 17** -- _Unclaimed_
 * **August 21** -- _Unclaimed_
 * **September 18** -- _Unclaimed_
