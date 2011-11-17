@@ -15,7 +15,7 @@ To claim a particular month, simply add your name next to the (unclaimed) meetin
 
 # 2012 Meetings
 
-* **January 17** -- _Unclaimed_
+* **January 17** -- [Tim Tyrrell](https://github.com/timtyrrell)
 * **February 21** -- [Mando Escamilla](http://github.com/mando)
 * **April 17** -- [Brad Fults](https://github.com/h3h)
 * **May 15** -- [Robert Rasmussen](https://github.com/robrasmussen)
