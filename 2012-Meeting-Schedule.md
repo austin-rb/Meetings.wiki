@@ -24,4 +24,4 @@ To claim a particular month, simply add your name next to the (unclaimed) meetin
 * **August 21** -- _Unclaimed_
 * **September 18** -- [Matt Buck](https:github.com/techpeace)
 * **October 16** -- _Unclaimed_
-* **November 20** -- _Unclaimed_
+* **November 20** -- [Trevor Rosen](https://github.com/trevrosen)
