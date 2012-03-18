@@ -20,8 +20,8 @@ To claim a particular month, simply add your name next to the (unclaimed) meetin
 * **April 17** -- [Brad Fults](https://github.com/h3h)
 * **May 15** -- _Unclaimed_
 * **June 19** -- [Nola Stowe](https://github.com/rubygeek)
-* **July 17** -- [Rob Mack](https://github.com/robmack)
+* **July 17** -- _Unclaimed_
 * **August 21** -- _Unclaimed_
 * **September 18** -- [Matt Buck](https://github.com/techpeace)
-* **October 16** -- _Unclaimed_
+* **October 16** -- [Rob Mack](https://github.com/robmack)
 * **November 20** -- [Trevor Rosen](https://github.com/trevrosen)
