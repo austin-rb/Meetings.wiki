@@ -1,4 +1,4 @@
-Austin.RB aims to hold 10 meetings in 2012--one each month with the exception of March (SXSW) and December (holidays). Based on Cospace's availability, these meetings are tentatively scheduled for the 3rd Tuesday of the month (although this conflicts with [Austin Javascript's](http://austinjavascript.com/) monthly meeting) 
+Austin.RB aims to hold 10 meetings in 2012--one each month with the exception of March (SXSW) and December (holidays). These meetings are scheduled for the 2nd Wednesday of the month. 
 
 Each month will be delegated out to someone who will "own" that meeting. That person is responsible for the following:
 
@@ -17,11 +17,11 @@ To claim a particular month, simply add your name next to the (unclaimed) meetin
 
 * **January 17** -- [Tim Tyrrell](https://github.com/timtyrrell)
 * **February 21** -- [Mando Escamilla](https://github.com/mando)
-* **April 17** -- [Brad Fults](https://github.com/h3h)
-* **May 15** -- _Unclaimed_
-* **June 19** -- [Nola Stowe](https://github.com/rubygeek)
-* **July 17** -- _Unclaimed_
-* **August 21** -- _Unclaimed_
-* **September 18** -- [Matt Buck](https://github.com/techpeace)
-* **October 16** -- [Rob Mack](https://github.com/robmack)
-* **November 20** -- [Trevor Rosen](https://github.com/trevrosen)
+* **April 11** -- [Brad Fults](https://github.com/h3h)
+* **May 9** -- _Unclaimed_
+* **June 13** -- [Nola Stowe](https://github.com/rubygeek)
+* **July 11** -- _Unclaimed_
+* **August 8** -- _Unclaimed_
+* **September 12** -- [Matt Buck](https://github.com/techpeace)
+* **October 10** -- [Rob Mack](https://github.com/robmack)
+* **November 14** -- [Trevor Rosen](https://github.com/trevrosen)
