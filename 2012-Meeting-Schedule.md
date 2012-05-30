@@ -20,7 +20,7 @@ To claim a particular month, simply add your name next to the (unclaimed) meetin
 * **April 11** -- [Brad Fults](https://github.com/h3h)
 * **May 9** -- [Lance Vaughn] (https://github.com/austinrailsguy)
 * **June 13** -- [Nola Stowe](https://github.com/rubygeek)
-* **July 11** -- _Unclaimed_
+* **July 11** -- [Ethan Waldo] (https://github.com/Dishwasha)
 * **August 8** -- [Lance Vaughn] (https://github.com/austinrailsguy) (Note: Lone Star Ruby is Aug 9-11)
 * **September 12** -- [Matt Buck](https://github.com/techpeace)
 * **October 10** -- [Rob Mack](https://github.com/robmack)
