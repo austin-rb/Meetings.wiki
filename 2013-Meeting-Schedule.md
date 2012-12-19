@@ -1,0 +1,26 @@
+Austin.RB aims to hold 10 meetings in 2013—one each month with the exception of March (SXSW) and December (holidays). These meetings are scheduled for the first Monday of the month at 7pm at Capital Factory downtown.
+
+Each month will be delegated out to someone who will "own" that meeting. That person is responsible for the following:
+
+* Scheduling a speaker to present a ~40-minute talk
+* Creating a prompt for the pair-programming / Code Kata activity
+* Emcee the event
+* Updating [austinrb.org](http://austinrb.org/) with meeting details
+* Promoting the event through Twitter, Facebook, Plancast, et al.
+
+## Claiming A Meeting
+
+To claim a particular month, simply add your name next to the (unclaimed) meeting, with a link to your GitHub profile. Meeting responsibilities will be given on a first-come basis, but swaps and handoffs can definitely be arranged later.
+
+# 2012 Meetings
+
+* **January 7** -- [Brad Fults](https://github.com/h3h)
+* **February 5** -- *Available*
+* **April 1** -- *Available*
+* **May 6** -- *Available*
+* **June 3** -- *Available*
+* **July 1** -- *Available*
+* **August 5** -- *Available*
+* **September 2** -- *Available*
+* **October 7** -- *Available*
+* **November 4** -- *Available*
