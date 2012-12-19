@@ -12,7 +12,7 @@ Each month will be delegated out to someone who will "own" that meeting. That pe
 
 To claim a particular month, simply add your name next to the (unclaimed) meeting, with a link to your GitHub profile. Meeting responsibilities will be given on a first-come basis, but swaps and handoffs can definitely be arranged later.
 
-# 2012 Meetings
+# 2013 Meetings
 
 * **January 7** -- [Brad Fults](https://github.com/h3h)
 * **February 5** -- *Available*
