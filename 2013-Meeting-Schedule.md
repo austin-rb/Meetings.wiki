@@ -16,6 +16,7 @@ To claim a particular month, simply add your name next to the (unclaimed) meetin
 
 * **January 7** -- [Brad Fults](https://github.com/h3h)
 * **February 5** -- *Available*
+* **March** -- *No event; SXSW*
 * **April 1** -- [Tim Tyrrell](http://twitter.com/timtyrrell)
 * **May 6** -- [Nola Stowe](https://github.com/rubygeek)
 * **June 3** -- *Available*
@@ -24,3 +25,4 @@ To claim a particular month, simply add your name next to the (unclaimed) meetin
 * **September 2** -- *Available*
 * **October 7** -- *Available*
 * **November 4** -- *Available*
+* **December** -- *No event; Web Bash*
