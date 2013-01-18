@@ -23,6 +23,6 @@ To claim a particular month, simply add your name next to the (unclaimed) meetin
 * **July 1** -- *Available*
 * **August 5** -- *Available*
 * **September 2** -- *Available*
-* **October 7** -- *Available*
+* **October 7** -- [Michael May](http://twitter.com/ehm_may)
 * **November 4** -- *Available*
 * **December** -- *No event; Web Bash*
