@@ -15,11 +15,11 @@ To claim a particular month, simply add your name next to the (unclaimed) meetin
 # 2013 Meetings
 
 * **January 7** -- [Brad Fults](https://github.com/h3h)
-* **February 5** -- *Available*
+* **February 5** -- [Brad Fults](https://github.com/h3h)
 * **March** -- *No event; SXSW*
 * **April 1** -- [Tim Tyrrell](http://twitter.com/timtyrrell)
 * **May 6** -- [Nola Stowe](https://github.com/rubygeek)
-* **June 3** -- *Available*
+* **June 3** -- [Tim Tyrrell](http://twitter.com/timtyrrell)
 * **July 1** -- *Available*
 * **August 5** -- *Available*
 * **September 2** -- *Available*
