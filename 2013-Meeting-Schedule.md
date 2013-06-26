@@ -20,9 +20,9 @@ To claim a particular month, simply add your name next to the (unclaimed) meetin
 * **April 1** -- [Tim Tyrrell](http://twitter.com/timtyrrell)
 * **May 6** -- [Nola Stowe](https://github.com/rubygeek)
 * **June 3** -- [Tim Tyrrell](http://twitter.com/timtyrrell)
-* **July 1** -- *Available*
+* **July 1** -- [Scott Bellware](http://twitter.com/sbellware)
 * **August 5** -- [Tim Tyrrell](http://twitter.com/timtyrrell) with [Mike Ford](http://twitter.com/mikejford) presenting on Artoo
 * **September 2** -- *Available*
 * **October 7** -- [Michael May](http://twitter.com/ehm_may)
-* **November 4** -- *Available*
+* **November 4** -- [Mark Sim](http://twitter.com/marksim)
 * **December** -- *No event; Web Bash*
