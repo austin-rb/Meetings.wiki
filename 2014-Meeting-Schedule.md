@@ -12,17 +12,19 @@ Each month will be delegated out to someone who will "own" that meeting. That pe
 
 To claim a particular month, simply add your name next to the (unclaimed) meeting, with a link to your GitHub profile. Meeting responsibilities will be given on a first-come basis, but swaps and handoffs can definitely be arranged later.
 
+## Random Meeting Ideas We'd like to See
+
 # 2014 Meetings
 
-* **January 6** -- [Trevor Rosen](https://github.com/trevrosen)
+* **January 6** -- [Trevor Rosen](https://github.com/trevrosen) - ["Concurrenceh!"](https://github.com/trevrosen/concurrency-presentation)
 * **February 3** -- 
 * **March** -- *No event; SXSW*
-* **April 7** -- 
+* **April 7** -- Lightning Talks (placeholder - theme/details TBA)
 * **May 5** -- 
 * **June 2** -- 
 * **July 7** -- 
 * **August 4** -- 
 * **September 8** -- Note this is the second Monday; need to clear with Capital Factory
 * **October 6** -- 
-* **November 3** -- 
-* **December** -- *No event; Web Bash*
+* **November 3** -- [Trevor Rosen](https://github.com/trevrosen) - "Ruby's Friends Arduino and ARM"
+* **December** -- *No event - party. Annual multi-meetup holiday bash (details TBA in November)*
