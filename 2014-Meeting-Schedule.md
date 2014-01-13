@@ -13,6 +13,15 @@ Each month will be delegated out to someone who will "own" that meeting. That pe
 To claim a particular month, simply add your name next to the (unclaimed) meeting, with a link to your GitHub profile. Meeting responsibilities will be given on a first-come basis, but swaps and handoffs can definitely be arranged later.
 
 ## Random Meeting Ideas We'd like to See
+This is a list of topics that have come up on the organizers' mailing list.  If you're interested in talking but don't know what to talk about, the below are some ideas we think would resonate with the community.
+
+* The latest and greatest in RSpec
+* SOLID principles in Ruby
+* Design patterns in Ruby
+* Ruby's FFI library
+* How to write native C extensions
+* Extracting business logic out of ActiveRecord
+* How to refactor effectively
 
 # 2014 Meetings
 
