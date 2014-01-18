@@ -1,0 +1,11 @@
+For this meeting, we'd like to have folks signup for 10 minute slot to talk about 5 of their favorite gems!
+
+Please add your name and the list of gems you would like to talk about, first come first serve!
+
+1. [name] [5 gems]
+2. [name] [5 gems]
+3. [name] [5 gems]
+4. [name] [5 gems]
+5. [name] [5 gems]
+6. [name] [5 gems]
+
