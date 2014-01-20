@@ -2,7 +2,7 @@ For this meeting, we'd like to have folks signup for 10 minute slot to talk abou
 
 Please add your name and the list of gems you would like to talk about, first come first serve!
 
-1. [name] [5 gems]
+1. Scott Bellware: Single, Setter, Output, Extension, Proof
 2. [name] [5 gems]
 3. [name] [5 gems]
 4. [name] [5 gems]
