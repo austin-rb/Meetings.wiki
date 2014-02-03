@@ -2,9 +2,9 @@ For this meeting, we'd like to have folks signup for 10 minute slot to talk abou
 
 Please add your name and the list of gems you would like to talk about, first come first serve!
 
-1. Scott Bellware: Single, Setter, Output, Extension, Proof
-2. Ethan Garofolo: xkcd_sfw_generator, byebug, term-ansicolor, `2.times{puts 'TBD'}`
-3. Justin Litchfield: diametric, twitter, hashie, faraday, adamantium
+1. Ethan Garofolo: xkcd_sfw_generator, byebug, term-ansicolor, `2.times{puts 'TBD'}`
+2. Justin Litchfield: diametric, twitter, hashie, faraday, adamantium
+3. [name] [5 gems]
 4. [name] [5 gems]
 5. [name] [5 gems]
 6. [name] [5 gems]
