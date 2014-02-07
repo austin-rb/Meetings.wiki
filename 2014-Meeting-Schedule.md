@@ -27,7 +27,7 @@ This is a list of topics that have come up on the organizers' mailing list.  If 
 
 * **January 6** -- [Trevor Rosen](https://github.com/trevrosen) - ["Concurrenceh!"](https://github.com/trevrosen/concurrency-presentation)
 * **February 3** -- 
-* **March** -- *No event; SXSW*
+* **March 3** -- No Conflict with SXSW this year! - [Nola](https://github.com/rubygeek)
 * **April 7** -- Lightning Talks (placeholder - theme/details TBA)
 * **May 5** -- 
 * **June 2** -- 
