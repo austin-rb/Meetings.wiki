@@ -30,7 +30,7 @@ This is a list of topics that have come up on the organizers' mailing list.  If 
 * **March 3** -- No Conflict with SXSW this year! - [Nola](https://github.com/rubygeek)
 * **April 7** -- Lightning Talks (placeholder - theme/details TBA)
 * **May 5** -- 
-* **June 2** -- 
+* **June 2** -- [Brad Fults](https://github.com/h3h) hosting, [Andrew Harrison](https://github.com/atharrison) talking 
 * **July 7** -- 
 * **August 4** -- 
 * **September 8** -- Note this is the second Monday; need to clear with Capital Factory
