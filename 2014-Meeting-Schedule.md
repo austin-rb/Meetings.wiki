@@ -33,7 +33,7 @@ This is a list of topics that have come up on the organizers' mailing list.  If 
 * **June 2** -- [Mando Escamilla](https://github.com/mando) hosting, [Andrew Harrison](https://github.com/atharrison) talking 
 * **July 7** -- 
 * **August 4** -- 
-* **September 8** -- Note this is the second Monday; need to clear with Capital Factory
+* **September 2** -- Note this is tuesday since Capital Factory is closed Sept 1.
 * **October 6** -- 
 * **November 3** -- [Trevor Rosen](https://github.com/trevrosen) - "Ruby's Friends Arduino and ARM"
 * **December** -- *No event - party. Annual multi-meetup holiday bash (details TBA in November)*
