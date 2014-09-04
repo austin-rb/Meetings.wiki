@@ -6,7 +6,7 @@ Austin.RB aims to hold 11 meetings per year—one each month with the exception 
 
 ## Claiming A Meeting
 
-Contact Nola if you want to speak or have an idea for a topic!
+Contact Nola@rubygeek.com if you want to speak or have an idea for a topic!
 
 ## Random Meeting Ideas We'd like to See
 This is a list of topics that have come up on the organizers' mailing list.  If you're interested in talking but don't know what to talk about, the below are some ideas we think would resonate with the community.
