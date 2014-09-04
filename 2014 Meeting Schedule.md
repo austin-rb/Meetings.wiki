@@ -2,7 +2,7 @@ Austin.RB aims to hold 11 meetings per year—one each month with the exception 
 
 # Meetup Group
 
-[We are in Meetup](http://www.meetup.com/austinrb/)
+[We are on Meetup now!](http://www.meetup.com/austinrb/)
 
 ## Claiming A Meeting
 
