@@ -32,4 +32,4 @@ This is a list of topics that have come up on the organizers' mailing list.  If 
 * **September 2** -- Refactor All The Things (Note this is tuesday since Capital Factory is closed Sept 1)
 * **October 6** --  Functional Programming in Ruby - Louis Salin
 * **November 3** -- [Trevor Rosen](https://github.com/trevrosen) - "Ruby's Friends Arduino and ARM"
-* **December 1 ** -- 
+* **December 1** -- 
