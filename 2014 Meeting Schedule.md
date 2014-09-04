@@ -1,4 +1,4 @@
-Austin.RB aims to hold 11 meetings per year—one each month with the exception of March (SXSW). These meetings are scheduled for the first Monday of the month at 7pm at Capital Factory downtown.
+Austin.RB aims to hold 12 meetings per year—one each (pending available meeting space). These meetings are scheduled for the first Monday of the month at 7pm at Capital Factory downtown.
 
 # Meetup Group
 
