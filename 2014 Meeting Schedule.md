@@ -31,5 +31,5 @@ This is a list of topics that have come up on the organizers' mailing list.  If 
 * **August 4** -- Nola and Jesse, Dart: Another tool in the toolbox. 
 * **September 2** -- Refactor All The Things (Note this is tuesday since Capital Factory is closed Sept 1)
 * **October 6** --  Functional Programming in Ruby - Louis Salin
-* **November 3** -- [Trevor Rosen](https://github.com/trevrosen) - "Ruby's Friends Arduino and ARM"
+* **November 3** -- [Trevor Rosen](https://github.com/trevrosen) - "Let's Learn More about (TCP/IP/UDP) Networking! A Q&A Funtimes Event"
 * **December 1** -- 
