@@ -32,4 +32,4 @@ This is a list of topics that have come up on the organizers' mailing list.  If 
 * **September 2** -- Refactor All The Things (Note this is tuesday since Capital Factory is closed Sept 1)
 * **October 6** --  Functional Programming in Ruby - Louis Salin
 * **November 3** -- Networking AMA with Metasploit devs (Tod Beardsley, James 'egyp7' Lee, Trevor Rosen)
-* **December 1** -- 
+* **December 1** -- Roomba Hacking with Ruby - Eric Wood
