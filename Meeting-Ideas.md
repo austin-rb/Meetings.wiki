@@ -1,5 +1,5 @@
 ### Add your ideas for talks you want to *hear*
-* topic - name/email/twitter
+* Book Study Group, POODR or Eloquent Ruby - @rubygeek
 * topic - name/email/twitter
 * topic - name/email/twitter
 
