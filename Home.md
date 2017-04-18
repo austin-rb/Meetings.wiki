@@ -2,8 +2,7 @@ Welcome to the Meetings wiki!
 
 Post your ideas for talk topics you want to hear or give.
 
-**[[Current Meeting Schedule]]**
-* We use [Meetup.com](http://www.austinrb.org) now :)
+* We use [Meetup.com](http://www.austinrb.org) now to schedule meetings:)
 
 ## Past Years
  * **[[2014 Meeting Schedule]]**
